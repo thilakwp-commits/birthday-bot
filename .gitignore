@@ -1,0 +1,14 @@
+# Database credentials
+/config/db.php
+
+# Composer dependencies
+/vendor/
+
+# Environment files
+.env
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp

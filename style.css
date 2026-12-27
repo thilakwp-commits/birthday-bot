@@ -1,0 +1,177 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, "Noto Sans Sinhala", sans-serif;
+    background: #f1f5f9;
+    color: #263445;
+}
+
+.login-box {
+    max-width: 420px;
+    margin: 70px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px #0001;
+}
+
+.login-box h2 {
+    text-align: center;
+    color: #1765a0;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #ccd5df;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button, .btn {
+    display: inline-block;
+    background: #1765a0;
+    color: white;
+    padding: 11px 16px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+button:hover, .btn:hover {
+    background: #104b78;
+}
+
+.topbar {
+    background: #123d62;
+    color: white;
+    padding: 15px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.layout {
+    display: flex;
+    min-height: 80vh;
+}
+
+.sidebar {
+    width: 230px;
+    background: #194c73;
+    padding: 15px;
+    flex-shrink: 0;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 13px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-bottom: 5px;
+}
+
+.sidebar a:hover {
+    background: #28678f;
+}
+
+.content {
+    flex: 1;
+    padding: 25px;
+    min-width: 0;
+}
+
+.footer {
+    text-align: center;
+    padding: 18px;
+    background: white;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin: 20px 0;
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.card h3 {
+    color: #1765a0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 18px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #e5eff7;
+}
+
+.success {
+    color: green;
+}
+
+.error {
+    color: red;
+}
+
+.danger {
+    background: #c0392b;
+}
+
+@media(max-width:700px) {
+    .layout {
+        display: block;
+    }
+
+    .sidebar {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 4px;
+    }
+
+    .sidebar a {
+        font-size: 13px;
+        padding: 10px 5px;
+    }
+
+    .content {
+        padding: 12px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
